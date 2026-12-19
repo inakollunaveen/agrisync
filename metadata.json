@@ -1,0 +1,6 @@
+{
+  "name": "AgriSync",
+  "description": "Cooperative agricultural machinery sharing and harvest transport optimization platform for farmers, machinery owners, and vehicle operators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
