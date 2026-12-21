@@ -1,10 +1,10 @@
-import { Link } from 'react-router-dom';
+﻿import { Link } from 'react-router-dom';
 import { ArrowRight, Tractor, Truck, Users } from 'lucide-react';
 
-const HERO_IMG = '/src/assets/images/hero_farmland_harvest_1797664403641.jpg';
-const HARVESTER_IMG = '/src/assets/images/machinery_combine_harvester_1797664403294.jpg';
-const TRUCK_IMG = '/src/assets/images/transport_grain_truck_1797664404448.jpg';
-const FARMERS_IMG = '/src/assets/images/cooperative_farmers_field_1797664404255.jpg';
+const HERO_IMG = '/images/hero_farmland_harvest_1797664403641.jpg';
+const HARVESTER_IMG = '/images/machinery_combine_harvester_1797664403294.jpg';
+const TRUCK_IMG = '/images/transport_grain_truck_1797664404448.jpg';
+const FARMERS_IMG = '/images/cooperative_farmers_field_1797664404255.jpg';
 
 export function LandingPage() {
   return (
@@ -14,7 +14,7 @@ export function LandingPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
           <div className="lg:col-span-6 flex flex-col justify-center">
             <p className="text-xs font-medium text-[#4E5A52]">
-              Andhra Pradesh · Cooperative Agriculture Platform
+              Andhra Pradesh Â· Cooperative Agriculture Platform
             </p>
             <h1 className="mt-4 font-display text-[clamp(2.25rem,4vw,3.75rem)] leading-[1.08] font-semibold tracking-tight text-[#1A211D] text-balance">
               Share farm machinery and harvest transport without paying twice.
@@ -54,7 +54,7 @@ export function LandingPage() {
           <div>
             <p className="text-xs text-[#4E5A52]">Seeded Districts</p>
             <p className="mt-1 text-sm font-medium text-[#1A211D]">
-              Palnadu · Guntur · Kakinada · Konaseema · East Godavari
+              Palnadu Â· Guntur Â· Kakinada Â· Konaseema Â· East Godavari
             </p>
           </div>
           <div>
@@ -96,7 +96,7 @@ export function LandingPage() {
             <div className="p-6 flex-1 flex flex-col">
               <div className="flex items-center gap-2 text-xs text-[#4E5A52]">
                 <span>01. Verified Machinery</span>
-                <span aria-hidden="true">·</span>
+                <span aria-hidden="true">Â·</span>
                 <span>EDF Scheduling</span>
               </div>
               <h3 className="mt-2 font-display text-xl font-semibold text-[#1A211D]">
@@ -120,7 +120,7 @@ export function LandingPage() {
             <div className="p-6 flex-1 flex flex-col">
               <div className="flex items-center gap-2 text-xs text-[#4E5A52]">
                 <span>02. Harvest Transport</span>
-                <span aria-hidden="true">·</span>
+                <span aria-hidden="true">Â·</span>
                 <span>FFD Bin Packing</span>
               </div>
               <h3 className="mt-2 font-display text-xl font-semibold text-[#1A211D]">
@@ -144,7 +144,7 @@ export function LandingPage() {
             <div className="p-6 flex-1 flex flex-col">
               <div className="flex items-center gap-2 text-xs text-[#4E5A52]">
                 <span>03. Multi-Party Trust</span>
-                <span aria-hidden="true">·</span>
+                <span aria-hidden="true">Â·</span>
                 <span>Full Audit Trail</span>
               </div>
               <h3 className="mt-2 font-display text-xl font-semibold text-[#1A211D]">
@@ -187,3 +187,4 @@ export function LandingPage() {
     </div>
   );
 }
+
