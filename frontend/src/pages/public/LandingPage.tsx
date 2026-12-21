@@ -14,7 +14,7 @@ export function LandingPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
           <div className="lg:col-span-6 flex flex-col justify-center">
             <p className="text-xs font-medium text-[#4E5A52]">
-              Andhra Pradesh Â· Cooperative Agriculture Platform
+              Andhra Pradesh· Cooperative Agriculture Platform
             </p>
             <h1 className="mt-4 font-display text-[clamp(2.25rem,4vw,3.75rem)] leading-[1.08] font-semibold tracking-tight text-[#1A211D] text-balance">
               Share farm machinery and harvest transport without paying twice.
@@ -54,7 +54,7 @@ export function LandingPage() {
           <div>
             <p className="text-xs text-[#4E5A52]">Seeded Districts</p>
             <p className="mt-1 text-sm font-medium text-[#1A211D]">
-              Palnadu Â· Guntur Â· Kakinada Â· Konaseema Â· East Godavari
+              Palnadu · Guntur · Kakinada · Konaseema · East Godavari
             </p>
           </div>
           <div>
@@ -96,7 +96,7 @@ export function LandingPage() {
             <div className="p-6 flex-1 flex flex-col">
               <div className="flex items-center gap-2 text-xs text-[#4E5A52]">
                 <span>01. Verified Machinery</span>
-                <span aria-hidden="true">Â·</span>
+                <span aria-hidden="true">A·</span>
                 <span>EDF Scheduling</span>
               </div>
               <h3 className="mt-2 font-display text-xl font-semibold text-[#1A211D]">
@@ -120,7 +120,7 @@ export function LandingPage() {
             <div className="p-6 flex-1 flex flex-col">
               <div className="flex items-center gap-2 text-xs text-[#4E5A52]">
                 <span>02. Harvest Transport</span>
-                <span aria-hidden="true">Â·</span>
+                <span aria-hidden="true">A·</span>
                 <span>FFD Bin Packing</span>
               </div>
               <h3 className="mt-2 font-display text-xl font-semibold text-[#1A211D]">
@@ -144,7 +144,7 @@ export function LandingPage() {
             <div className="p-6 flex-1 flex flex-col">
               <div className="flex items-center gap-2 text-xs text-[#4E5A52]">
                 <span>03. Multi-Party Trust</span>
-                <span aria-hidden="true">Â·</span>
+                <span aria-hidden="true">A·</span>
                 <span>Full Audit Trail</span>
               </div>
               <h3 className="mt-2 font-display text-xl font-semibold text-[#1A211D]">
