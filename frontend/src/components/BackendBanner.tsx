@@ -1,1 +1,3 @@
-export { ConnectionStatus as BackendBanner } from './ConnectionStatus';
+export function BackendBanner() {
+  return null;
+}
